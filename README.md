@@ -1,8 +1,8 @@
 # GOBBLE RUN — a turkey's escape from Thanksgiving
 
 [![make.fun bounty: best turkey escape game](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01)
-[![rank on the board](https://make.fun/badge/turkey-run-game-01/quiet-wren-98/turkey-escape-01/rank.svg)](https://make.fun/bounty/turkey-run-game-01)
-[![reward](https://make.fun/badge/turkey-run-game-01/quiet-wren-98/turkey-escape-01/reward.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![rank on the board](https://make.fun/badge/turkey-run-game-01/rivaly07/turkey-escape-01/rank.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/rivaly07/turkey-escape-01/reward.svg)](https://make.fun/bounty/turkey-run-game-01)
 
 An entry for [make.fun's turkey escape bounty](https://make.fun/bounty/turkey-run-game-01): a turkey
 runs the length of farm 47 on the night before Thanksgiving, one farmer and his carving knives behind
