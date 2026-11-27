@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf-8><div id=stage><canvas id="gobble" width=1280 height=720></canvas></div><pre id=log></pre>
+<script type="module">
+const log=m=>{document.getElementById('log').textContent+=m+"\n"};
+window.addEventListener('error',e=>log('ERR '+e.message+' @'+e.lineno));
+import('/src/game.js').then(()=>{
+  const g=window.gobbleRun;
+  log('kind='+(g.shot.kind)+' state='+g.state+' final='+g.finalScore+' dist='+g.finalDistance+' lives='+g.lives);
+}).catch(e=>log('IMPORT FAIL '+e.message));
+</script>

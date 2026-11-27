@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>GOBBLE RUN — A Turkey's Escape from Thanksgiving</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- The game is plain static files: this page, the one module it loads and their imports. No
+     library, no network request, no image and no sound file: every shape is a canvas path and
+     every sound is synthesised with WebAudio. -->
+<style>
+  html, body { margin: 0; height: 100%; background: #060409; overflow: hidden; }
+  #stage {
+    position: fixed; inset: 0; display: grid; place-items: center;
+    background: radial-gradient(circle at 50% 45%, #170e20 0%, #060409 72%);
+  }
+  canvas#gobble {
+    display: block; width: min(100vw, 177.78vh); height: auto; aspect-ratio: 16 / 9;
+    background: #0b0710; box-shadow: 0 0 70px rgba(255, 138, 61, 0.18);
+  }
+</style>
+</head>
+<body>
+  <div id="stage"><canvas id="gobble" width="1280" height="720"></canvas></div>
+  <script type="module" src="./src/game.js"></script>
+</body>
+</html>
